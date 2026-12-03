@@ -1,0 +1,5 @@
+{
+  "name": "tools-themes",
+  "owner": { "name": "Rakhim Davletkaliyev" },
+  "plugins": [{ "name": "proof-light", "source": "./claude/proof-light" }]
+}
