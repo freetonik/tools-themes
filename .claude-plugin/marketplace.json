@@ -1,5 +1,8 @@
 {
   "name": "tools-themes",
   "owner": { "name": "Rakhim Davletkaliyev" },
-  "plugins": [{ "name": "proof-light", "source": "./claude/proof-light" }]
+  "plugins": [
+    { "name": "proof-light", "source": "./claude/proof-light" },
+    { "name": "daobeam", "source": "./claude/daobeam" }
+  ]
 }
