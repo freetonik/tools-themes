@@ -7,7 +7,7 @@ const { theme, problems } = makeColors({
   label: 'Daobeam',
   roles: { accent: '#000088', danger: '#880000', success: '#005800', warning: '#8a5a00', pro: '#880088' },
   only: 'light',
-  codeTheme: { light: 'solarized-light' },
+  codeTheme: { light: 'light-plus' },
   light: {
     gray: {
       anchors: {
